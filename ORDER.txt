@@ -1,0 +1,12 @@
+Make padding system
+    each padding digit is the number of the digits there are
+Make Mix col system
+    matrix multiplication 
+
+ORDER
+
+round:
+    SubBytes
+    ShiftRows
+    MixCols
+    RoundKey
